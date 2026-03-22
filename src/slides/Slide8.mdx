@@ -1,0 +1,9 @@
+# The NSGA-II Workflow
+
+1. **Initialization:** Start with a randomly generated population $P_0$.
+2. **Evaluation:** Evaluate fitness functions for all objectives.
+3. **Non-dominated Sorting:** Rank solutions into Fronts (Front 1 is non-dominated, Front 2 is dominated only by Front 1, etc.).
+4. **Crowding Distance Calculation:** For each front, track how close solutions are to their neighbors on the curve. *Edge solutions are highly prized to widen the front.*
+5. **Tournament Selection:** Select parents preferring lower rank (better front) or larger crowding distance (less crowded area).
+6. **Genetic Operators:** Perform crossover (mating) and mutation to create offspring $Q_t$.
+7. **Elitist Replacement:** Combine parents $P_t$ and offspring $Q_t$ into a large pool $R_t$. Sort into fronts and truncate back to size $N$ using crowding distance as the tie-breaker.

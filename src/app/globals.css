@@ -1,4 +1,15 @@
 @import "tailwindcss";
+@plugin "@tailwindcss/typography";
+@import 'katex/dist/katex.min.css';
+
+@theme {
+  --font-bitcount: "Bitcount Grid Double Ink", monospace;
+}
+
+@font-face {
+  font-family: "Bitcount Grid Double Ink";
+  src: local("Bitcount Grid Double Ink");
+}
 
 :root {
   --background: #ffffff;

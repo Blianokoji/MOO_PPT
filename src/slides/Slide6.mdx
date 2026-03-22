@@ -1,0 +1,13 @@
+# Solving MOO: Classical vs. Soft Computing
+
+### Classical (Scalarization)
+Converting multiple objectives into one using predefined weights:
+
+$$\min \sum_{i=1}^{k} w_i \cdot f_i(x)$$
+
+**Problem**: Requires prior knowledge of weights. Decision makers often don't know what they want until they see their options. It also fails to find non-convex Pareto fronts.
+
+### Soft Computing (Evolutionary Algorithms)
+Uses population-based heuristics (like Genetic Algorithms) to find the *entire* Pareto front in a single simulation run.
+
+Instead of outputting one solution based on arbitrary weights, Evolutionary MOO outputs a **menu of optimal solutions** for the decision-maker to choose from at the end of the process.

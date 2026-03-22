@@ -1,0 +1,10 @@
+# Deep Dive: NSGA-II Algorithm
+
+**Full Name:** Non-dominated Sorting Genetic Algorithm II (*Deb et al., 2002*).
+
+NSGA-II is one of the most popular evolutionary algorithms for handling multi-objective optimization.
+
+### Key Features
+1. **Elitism Strategy:** Preserves the best solutions found so far by carrying them over to the next generation without losing good traits.
+2. **Fast Non-dominated Sorting:** Groups the population into progressively worse "fronts" based on Pareto dominance. Complexity is $O(MN^2)$ where $M$ is objectives and $N$ is population.
+3. **Crowding Distance:** A metric used to ensure the population maintains diversity by preferring solutions that are far away from their neighbors in the objective space.
